@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>A Little Universe For You ✨</title>
+
+<style>
+
+body{
+margin:0;
+padding:0;
+font-family:Comic Sans MS,sans-serif;
+background:linear-gradient(to bottom,#ffe6f2,#fff7fb);
+text-align:center;
+overflow-x:hidden;
+}
+
+.container{
+padding:30px;
+}
+
+h1{
+color:#ff69b4;
+font-size:45px;
+}
+
+.subtitle{
+font-size:18px;
+color:#666;
+margin-bottom:30px;
+}
+
+.gallery{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+margin-bottom:40px;
+}
+
+.polaroid{
+background:white;
+padding:10px;
+border-radius:15px;
+box-shadow:0 4px 15px rgba(0,0,0,0.15);
+width:220px;
+}
+
+.polaroid img{
+width:100%;
+border-radius:10px;
+}
+
+.stars{
+margin-top:30px;
+}
+
+.star{
+font-size:35px;
+cursor:pointer;
+margin:8px;
+transition:0.3s;
+display:inline-block;
+}
+
+.star:hover{
+transform:scale(1.3);
+}
+
+.quiz-box{
+background:white;
+padding:20px;
+margin:25px auto;
+width:80%;
+max-width:500px;
+border-radius:20px;
+box-shadow:0 4px 15px rgba(0,0,0,0.1);
+}
+
+button{
+padding:10px 20px;
+border:none;
+border-radius:15px;
+cursor:pointer;
+background:#ff8dc7;
+color:white;
+margin:5px;
+}
+
+button:hover{
+opacity:0.8;
+}
+
+#finalMessage{
+display:none;
+background:white;
+padding:25px;
+margin:40px auto;
+width:80%;
+max-width:600px;
+border-radius:20px;
+box-shadow:0 4px 15px rgba(0,0,0,0.15);
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>✨ A Little Universe For You ✨</h1>
+
+<p class="subtitle">
+A random little gift made with love ♡
+</p>
+
+<div class="gallery">
+
+<div class="polaroid">
+<img src="bebe.jpg">
+<p>My Favorite Human 💕</p>
+</div>
+
+<div class="polaroid">
+<img src="my love.jpg">
+<p>My Safe Place 🌷</p>
+</div>
+
+</div>
+
+<h2>⭐ Find The 15 Little Stars ⭐</h2>
+
+<div class="stars">
+
+<span class="star" onclick="showStar(0)">⭐</span>
+<span class="star" onclick="showStar(1)">⭐</span>
+<span class="star" onclick="showStar(2)">⭐</span>
+<span class="star" onclick="showStar(3)">⭐</span>
+<span class="star" onclick="showStar(4)">⭐</span>
+<span class="star" onclick="showStar(5)">⭐</span>
+<span class="star" onclick="showStar(6)">⭐</span>
+<span class="star" onclick="showStar(7)">⭐</span>
+<span class="star" onclick="showStar(8)">⭐</span>
+<span class="star" onclick="showStar(9)">⭐</span>
+<span class="star" onclick="showStar(10)">⭐</span>
+<span class="star" onclick="showStar(11)">⭐</span>
+<span class="star" onclick="showStar(12)">⭐</span>
+<span class="star" onclick="showStar(13)">⭐</span>
+<span class="star" onclick="showStar(14)">⭐</span>
+</div>
+
+<h2>🎀 Little Quiz Time 🎀</h2>
+
+<div class="quiz-box">
+<h5>Question 1</h5>
+<p>Who is the cutest person in this universe?</p>
+<button onclick="alert('Correct 😌💕')">bebeandbaby</button>
+<button onclick="alert('Try again 😭')">bebe</button>
+</div>
+
+<div class="quiz-box">
+<h5>Question 2</h5>
+<p>How many stars are hidden above?</p>
+<button onclick="alert('Correct ⭐')">15</button>
+<button onclick="alert('Nope 😭')">10</button>
+</div>
+
+<div class="quiz-box">
+<h5>Question 3</h5>
+<p>Who deserves all the happiness?</p>
+<button onclick="alert('YESSS 🌷💕')">bebe</button>
+<button onclick="alert('Wrong answer 😭')">Nobody</button>
+</div>
+
+<div class="quiz-box">
+<h5>Question 4</h5>
+<p>?what color does your baby like?</p>
+<button onclick="alert('YESSS 🌷💕')">pink</button>
+<button onclick="alert('Wrong answer 😭')">red</button>
+</div>
+
+<div class="quiz-box">
+<h5>Question 5</h5>
+<p>does your baby prefer ice cream or cubes?</p>
+<button onclick="alert('YESSS 🌷💕')">both</button>
+<button onclick="alert('Wrong answer 😭')">neither</button>
+</div>
+
+
+<div id="finalMessage">
+<h2>💖 Secret Message 💖</h2>
+
+<p>
+Thank you for existing.<br><br>
+
+You are one of the most precious people in my little universe. 🌷
+
+I hope your days become softer, your smile becomes brighter, and your heart always finds reasons to stay happy.
+
+No matter what happens, please remember that you are loved more than you know. 💕
+
+⭐✨🌷💖
+</p>
+
+</div>
+
+<script>
+const messages = [
+"🌷 You make the world prettier.",
+"💖 You are deeply appreciated.",
+"⭐ You're doing better than you think.",
+"🌸 Your smile is adorable.",
+"🧸 Someone is proud of you.",
+"✨ You deserve kindness.",
+"💕 You are precious.",
+"🌙 Rest when you need to.",
+"🎀 You matter a lot.",
+"🌷 Keep shining.",
+"⭐ You're lovely.",
+"💖 You deserve happiness.",
+"🌸 You are enough.",
+"🧸 You are special.",
+"✨ Never forget how loved you are."
+];
+
+let opened = [];
+let clickedStars = 0;
+
+function showStar(index){
+
+if(opened.includes(index)){
+return;
+}
+
+opened.push(index);
+
+alert(messages[index]);
+
+clickedStars++;
+
+if(clickedStars === 15){
+
+setTimeout(()=>{
+
+alert(
+"🎉 Achievement Unlocked 🎉\n\nYou found every star in my little universe. ♡"
+);
+
+document.getElementById("finalMessage").style.display = "block";
+
+document.getElementById("finalMessage")
+.scrollIntoView({
+behavior:"smooth"
+});
+
+},300);
+
+}
+
+}
+
+</script>
+
+</div>
+
+</body>
+</html>s
